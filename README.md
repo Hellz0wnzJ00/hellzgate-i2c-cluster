@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">HellzGate I²C Cluster</h1>
-<p align="center"><strong>Wired firmware for HellzGate C5 FullGate</strong></p>
+<p align="center"><strong>HellzGate firmware for the C5 FullGate I²C cluster</strong></p>
 
 <p align="center">
   <img alt="Hardware ESP32-C5" src="https://img.shields.io/badge/ESP32-C5-ff2233?style=flat-square&labelColor=141419">
@@ -45,6 +45,6 @@ Use HellzGate only for authorized surveys.
 
 ---
 
-**HellzGate LLC** publishes documentation and compiled releases here. The wired I²C firmware is closed source. Its source code stays private.
+**HellzGate LLC** publishes documentation and compiled releases here. The HellzGate firmware builds for this cluster are closed source.
 
 [Main project](https://github.com/Hellz0wnzJ00/hellzgate) · [HellzGate.com](https://hellzgate.com/) · [Contact and licensing](https://hellzgate.com/contact.html)
